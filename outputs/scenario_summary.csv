@@ -1,0 +1,3 @@
+vehicle,carbon_price_gbp_per_tonne,n_routes,total_km,fixed_cost_gbp,running_cost_gbp,cash_cost_gbp,emissions_kg_co2e,carbon_cost_gbp,generalised_cost_gbp
+Diesel van,50.0,7,262.96,280.0,157.78,437.78,61.93,3.1,440.87
+Electric van,50.0,7,262.96,385.0,65.74,450.74,14.86,0.74,451.48

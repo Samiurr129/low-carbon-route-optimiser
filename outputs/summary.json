@@ -1,0 +1,98 @@
+{
+  "instance": {
+    "n_customers": 40,
+    "total_demand_kg": 6767.0,
+    "data": "synthetic, seed 42, Leeds-Bradford bounding box",
+    "base_carbon_price_gbp_per_tonne": 50.0
+  },
+  "baseline_one_trip_per_customer_diesel": {
+    "vehicle": "Diesel van",
+    "carbon_price_gbp_per_tonne": 50.0,
+    "n_routes": 40,
+    "total_km": 789.13,
+    "fixed_cost_gbp": 1600.0,
+    "running_cost_gbp": 473.48,
+    "cash_cost_gbp": 2073.48,
+    "emissions_kg_co2e": 156.48,
+    "carbon_cost_gbp": 7.82,
+    "generalised_cost_gbp": 2081.3
+  },
+  "distance_focused_plan_priced_as_diesel": {
+    "vehicle": "Diesel van",
+    "carbon_price_gbp_per_tonne": 50.0,
+    "n_routes": 8,
+    "total_km": 245.95,
+    "fixed_cost_gbp": 320.0,
+    "running_cost_gbp": 147.57,
+    "cash_cost_gbp": 467.57,
+    "emissions_kg_co2e": 58.75,
+    "carbon_cost_gbp": 2.94,
+    "generalised_cost_gbp": 470.51
+  },
+  "scenarios": [
+    {
+      "vehicle": "Diesel van",
+      "carbon_price_gbp_per_tonne": 50.0,
+      "n_routes": 7,
+      "total_km": 262.96,
+      "fixed_cost_gbp": 280.0,
+      "running_cost_gbp": 157.78,
+      "cash_cost_gbp": 437.78,
+      "emissions_kg_co2e": 61.93,
+      "carbon_cost_gbp": 3.1,
+      "generalised_cost_gbp": 440.87
+    },
+    {
+      "vehicle": "Electric van",
+      "carbon_price_gbp_per_tonne": 50.0,
+      "n_routes": 7,
+      "total_km": 262.96,
+      "fixed_cost_gbp": 385.0,
+      "running_cost_gbp": 65.74,
+      "cash_cost_gbp": 450.74,
+      "emissions_kg_co2e": 14.86,
+      "carbon_cost_gbp": 0.74,
+      "generalised_cost_gbp": 451.48
+    }
+  ],
+  "break_even_carbon_price_gbp_per_tonne": 275.33,
+  "tiny_exact_check": {
+    "n_customers": 8,
+    "capacity_kg": 700.0,
+    "heuristic_generalised_cost_gbp": 173.42,
+    "heuristic_routes": [
+      [
+        6,
+        8,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        5,
+        4,
+        7
+      ]
+    ],
+    "exact_generalised_cost_gbp": 173.42,
+    "exact_routes": [
+      [
+        6,
+        8,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        5,
+        4,
+        7
+      ]
+    ],
+    "optimality_gap_percent": 0.0
+  }
+}
